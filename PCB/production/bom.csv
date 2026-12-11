@@ -1,0 +1,7 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","LCSC"
+"C1","1","1uF","","","","Capacitor_SMD:C_0402_1005Metric","","C52923"
+"Q1","1","CH221K","","","","lcsc_footprints:C5125736_SOT-23-6_L2_9-W1_6-P0_95-LS2_8-BL-2","","C5125736"
+"R1","1","1k","","","","Resistor_SMD:R_0402_1005Metric","","C11702"
+"R2,R3","2","5.1k","","","","Resistor_SMD:R_0402_1005Metric","","C25905"
+"R4","1","47R","","","","Resistor_SMD:R_0603_1608Metric","","C23182"
+"USB1","1","CAX-TYPE-C-6PBS-IR6.8","","","","lcsc_footprints:C55072612_USB-C-SMD_CAX-TYPE-C-6PBS-IR6_8","","C55072612"
