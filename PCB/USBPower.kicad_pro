@@ -673,7 +673,7 @@
         "uuid": "d89d0f84-3cf8-44b6-b1e3-825e3c02fd5e"
       }
     ],
-    "used_designators": "USB1,U1,Q1,#PWR1-4,R1-4,#FLG1,H1-2,C1,J1-2",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
