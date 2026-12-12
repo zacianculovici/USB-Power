@@ -1,11 +1,11 @@
 Name,Qty,Qty Needed,Value,Vendor,Link,LCSC,Price ea. (USD),Price ext. (USD)
-C1,2,2,1uF,JLCPCB Parts,Parts,C52923, $0.01 , $0.02 
-Q1,5,2,CH221K,JLCPCB Parts,Parts,C5125736, $1.52 , $7.62 
-R1,2,2,1k,JLCPCB Parts,Parts,C11702, $0.00 , $0.01 
-"R2,R3",4,4,5.1k,JLCPCB Parts,Parts,C25905, $0.00 , $0.01 
-R4,2,2,47R,JLCPCB Parts,Parts,C23182, $0.00 , $0.01 
-USB1,2,2,CAX-TYPE-C-6PBS-IR6.8,JLCPCB Parts,Parts,C55072612, $0.06 , $0.11 
-PCB,5,5,-,JLCPCB,https://jlcpcb.com,-, $0.40 , $2.00 
-Assembly,1,1,-,JLCPCB,https://jlcpcb.com,-, $18.55 , $10.77 
-Shipping,1,1,-,Global Standard Direct Line,,-, $1.50 , $1.50 
-Total:,,,,,,,, $22.05 
+C1,2,2,1uF,JLCPCB Parts,Parts,C52923,$0.01,$0.02
+Q1,5,2,CH221K,JLCPCB Parts,Parts,C5125736,$1.52,$7.62
+R1,2,2,1k,JLCPCB Parts,Parts,C11702,$0.00,$0.01
+"R2,R3",4,4,5.1k,JLCPCB Parts,Parts,C25905,$0.00,$0.01
+R4,2,2,47R,JLCPCB Parts,Parts,C23182,$0.00,$0.01
+USB1,2,2,CAX-TYPE-C-6PBS-IR6.8,JLCPCB Parts,Parts,C55072612,$0.06,$0.11
+PCB,5,1,-,JLCPCB,https://jlcpcb.com,-,$0.40,$2.00
+Assembly,1,1,-,JLCPCB,https://jlcpcb.com,-,$10.77,$10.77
+Shipping,1,1,-,Global Standard Direct Line,,-,$1.50,$1.50
+Total:,,,,,,,,$22.05
