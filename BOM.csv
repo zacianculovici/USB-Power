@@ -6,6 +6,6 @@ R1,Part,2,0.00,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=C11702,JL
 R4,Part,2,0.00,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=C23182,JLCPCB Parts,Grant,,2,47R,C23182
 USB1,Part,2,0.06,0.11,https://jlcpcb.com/parts/componentSearch?searchTxt=C55072612,JLCPCB Parts,Grant,,2,CAX-TYPE-C-6PBS-IR6.8,C55072612
 PCB,PCB,5,0.40,2.00,https://jlcpcb.com,JLCPCB,Grant,,1,'-,'-
-Assembly,Part,1,10.77,10.77,https://jlcpcb.com,JLCPCB,Grant,,1,'-,'-
+Assembly,Part,1,10.77,10.77,https://jlcpcb.com/pcb-assembly,JLCPCB,Grant,,1,'-,'-
 Shipping,Shipping,1,1.50,1.50,,Global Standard Direct Line,Grant,,1,'-,'-
 Total,,,,22.05,,,,,,,
