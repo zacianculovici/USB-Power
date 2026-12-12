@@ -1,11 +1,11 @@
-Name,Qty,Qty Needed,Value,Vendor,Link,LCSC,Price ea. (USD),Price ext. (USD)
-C1,2,2,1uF,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C52923,C52923,$0.01,$0.02
-Q1,5,2,CH221K,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C5125736,C5125736,$1.52,$7.62
-R1,2,2,1k,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C11702,C11702,$0.00,$0.01
-"R2,R3",4,4,5.1k,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C25905,C25905,$0.00,$0.01
-R4,2,2,47R,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C23182,C23182,$0.00,$0.01
-USB1,2,2,CAX-TYPE-C-6PBS-IR6.8,JLCPCB Parts,https://jlcpcb.com/parts/componentSearch?searchTxt=C55072612,C55072612,$0.06,$0.11
-PCB,5,1,-,JLCPCB,https://jlcpcb.com,-,$0.40,$2.00
-Assembly,1,1,-,JLCPCB,https://jlcpcb.com,-,$10.77,$10.77
-Shipping,1,1,-,Global Standard Direct Line,,-,$1.50,$1.50
-Total:,-,-,-,-,-,-,-,$22.05
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Qty Needed,Value,LCSC
+C1,Part,2,0.01,0.02,https://jlcpcb.com/parts/componentSearch?searchTxt=C52923,JLCPCB Parts,Grant,,2,1uF,C52923
+Q1,Part,5,1.52,7.62,https://jlcpcb.com/parts/componentSearch?searchTxt=C5125736,JLCPCB Parts,Grant,,2,CH221K,C5125736
+R1,Part,2,0.00,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=C11702,JLCPCB Parts,Grant,,2,1k,C11702
+"R2,R3",Part,4,0.00,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=C25905,JLCPCB Parts,Grant,,4,5.1k,C25905
+R4,Part,2,0.00,0.01,https://jlcpcb.com/parts/componentSearch?searchTxt=C23182,JLCPCB Parts,Grant,,2,47R,C23182
+USB1,Part,2,0.06,0.11,https://jlcpcb.com/parts/componentSearch?searchTxt=C55072612,JLCPCB Parts,Grant,,2,CAX-TYPE-C-6PBS-IR6.8,C55072612
+PCB,PCB,5,0.40,2.00,https://jlcpcb.com,JLCPCB,Grant,,1,'-,'-
+Assembly,Part,1,10.77,10.77,https://jlcpcb.com,JLCPCB,Grant,,1,'-,'-
+Shipping,Shipping,1,1.50,1.50,,Global Standard Direct Line,Grant,,1,'-,'-
+Total,,,,22.05,,,,,,,
